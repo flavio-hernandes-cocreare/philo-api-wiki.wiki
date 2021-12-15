@@ -41,3 +41,23 @@ Every protected routes must be authenticated with the bearer token in request's 
 	}
 }
 ```
+## Properties
+| Attribute             | Type     | Description                       |
+|-----------------------|----------|-----------------------------------|
+| goal                  | double   | Meta de peso.                     |
+| timestamp             | datetime | Data da última coleta sobre peso. |
+| weight                | double   | Peso atual.                       |
+| bmi                   | double   | IMC                               |
+| body_fat              | double   | Gordura corporal                  |
+| body_fat_rate         | double   | % de gordural relacionada ao peso |
+| muscle_mass           | double   | Massa muscular                    |
+| basal_metabolism      | double   | Metabolismo base                  |
+| moisture              | double   | Quantidade de aguá                |
+| moisture_rate         | double   | % de aguá relacionada ao peso     |
+| visceral_fat_level    | double   | % de gordura visceral             |
+| bone_salt             | double   | % óssea                           |
+| protein_rate          | double   | % de proteina                     |
+| body_age              | double   | Idade corporal                    |
+| body_score            | double   | Pontuação corporal                |
+| skeletal_musclel_mass | double   | Massa muscular esquelética        |
+| impedance             | double   | Impêdancia média                  |
