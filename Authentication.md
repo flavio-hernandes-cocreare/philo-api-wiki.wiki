@@ -41,13 +41,13 @@ The password needs to follows the [password rules](#password-rules).
 
 ```json
 {
-    "name": "New User",
-    "email": "newuser@philo.care",
-    "phone": "1499901234",
-    "password": "Password@200OK",
-    "password_confirm": "Password@200OK",
-    "birthday": "1990-01-01",
-    "gender": "M",
+	"name": "Flavio Hernandes Júnior",
+	"email": "teste@teste.com.brs",
+	"phone": 51985043753,
+	"password": "Ab12345@",
+	"password_confirm": "Ab12345@",
+	"birthday": "1991-06-20",
+	"gender": "M"
 }
 ```
 
@@ -55,13 +55,18 @@ The password needs to follows the [password rules](#password-rules).
 
 ```json
 {
-    "data": {
-        "id": 1,
-        "name": "New User",
-        "email": "newuser@philo.care",
-        "phone": "1499901234",
-        "created_at": "2021-08-04T09:18:10.000000Z",
-    }
+	"data": {
+		"id": 39,
+		"name": "Flavio Hernandes Júnior",
+		"email": "teste@teste.com.brs",
+		"phone": 51985043753,
+		"one_signal_id": null,
+		"firebase_id": null,
+		"birthday": "1991-06-20T00:00:00.000000Z",
+		"gender": "Masculino",
+		"created_at": "2022-01-12T22:28:20.000000Z",
+		"updated_at": "2022-01-12T22:28:20.000000Z"
+	}
 }
 ```
 
