@@ -72,7 +72,7 @@ The password needs to follows the [password rules](#password-rules).
 
 ### Update
 
-*POST: `/api/auth/update`*
+*PUT: `/api/auth/update`*
 
 *The update action follow these rules:*
 
