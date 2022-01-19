@@ -117,6 +117,14 @@ The password needs to follows the [password rules](#password-rules).
 
 *This action does not immediately delete the user, it fills in the date of the deletion request (requested_delete_at), after 2 days the record will be physically deleted.*
 
+*Body:*
+
+```json
+{
+    "reason": "Motivo pela exclusão"
+}
+```
+
 ### Login
 
 *POST: `/api/auth/login`*
