@@ -6,6 +6,7 @@ Description of all routes related to user authentication.
 - [Routes](#routes)
   - [Register](#register)
   - [Update](#update)
+  - [Delete](#delete)
   - [Login](#login)
   - [Logout](#logout)
   - [Refresh](#refresh)
@@ -109,6 +110,12 @@ The password needs to follows the [password rules](#password-rules).
     }
 }
 ```
+
+### Delete
+
+*DELETE: `/api/user`*
+
+*This action does not immediately delete the user, it fills in the date of the deletion request (requested_delete_at), after 2 days the record will be physically deleted.*
 
 ### Login
 
