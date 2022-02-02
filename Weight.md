@@ -89,8 +89,11 @@ Every protected routes must be authenticated with the bearer token in request's 
     "skeletal_musclel_mass": 29.86,
     "impedance": 543.3
 }
+```
 
 *response:*
+
+```json
 {
     "data": {
         "id": 25075,
@@ -113,3 +116,4 @@ Every protected routes must be authenticated with the bearer token in request's 
         "timestamp": "2022-02-02T00:33:22.000000Z"
     }
 }
+```
