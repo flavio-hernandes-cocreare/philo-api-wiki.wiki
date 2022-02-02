@@ -57,7 +57,59 @@ Every protected routes must be authenticated with the bearer token in request's 
 | visceral_fat_level    | double   | % de gordura visceral             |
 | bone_salt             | double   | % óssea                           |
 | protein_rate          | double   | % de proteina                     |
-| body_age              | double   | Idade corporal                    |
+| body_age              | int      | Idade corporal                    |
 | body_score            | double   | Pontuação corporal                |
 | skeletal_musclel_mass | double   | Massa muscular esquelética        |
 | impedance             | double   | Impêdancia média                  |
+
+
+### Store a weight
+
+*GETPOST`/api/user/weight`*
+
+> All fields are required*.
+
+*request:*
+
+```json
+{
+    "body_weight": 79.25,
+    "bmi": 27.4,
+    "body_fat": 24.251,
+    "body_fat_rate": 30.6,
+    "muscle_mass": 52.39,
+    "basal_metabolism": 1535,
+    "moisture": 35.19,
+    "moisture_rate": 44.4,
+    "visceral_fat_level": 15,
+    "bone_salt": 2.87,
+    "protein_rate": 21.37855,
+    "body_age": 54,
+    "body_score": 69,
+    "skeletal_musclel_mass": 29.86,
+    "impedance": 543.3
+}
+
+*response:*
+{
+    "data": {
+        "id": 25075,
+        "code": "40B79B42-188C-EE4A-8ECC-B8E338693157",
+        "body_weight": 79.25,
+        "bmi": 27.4,
+        "body_fat": 24.2505,
+        "body_fat_rate": 30.6,
+        "muscle_mass": 52.39,
+        "basal_metabolism": 1535,
+        "moisture": 35.187,
+        "moisture_rate": 44.4,
+        "visceral_fat_level": 15,
+        "bone_salt": 2.87,
+        "protein_rate": 21.37855,
+        "body_age": 54,
+        "body_score": 69,
+        "skeletal_musclel_mass": 29.86,
+        "impedance": 543.3,
+        "timestamp": "2022-02-02T00:33:22.000000Z"
+    }
+}
