@@ -4,6 +4,7 @@ Description of all routes related to user weight data.
 
 - [Routes](#routes)
   - [Weight Amount](#weight-amount)
+  - [Store Weight](#store-a-weight)
 
 ---
 
