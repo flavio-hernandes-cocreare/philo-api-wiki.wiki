@@ -65,7 +65,7 @@ Every protected routes must be authenticated with the bearer token in request's 
 
 ### Store a weight
 
-*GETPOST`/api/user/weight`*
+*POST`/api/user/weight`*
 
 > All fields are required*.
 
