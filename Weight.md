@@ -68,14 +68,14 @@ Every protected routes must be authenticated with the bearer token in request's 
 
 *POST`/api/user/weight`*
 
-> only body_weight is required*.
+> only weight is required*.
 > the field that is not informed will be filled with the value of the last reading
 
 *request:*
 
 ```json
 {
-    "body_weight": 79.25,
+    "weight": 79.25,
     "bmi": 27.4,
     "body_fat": 24.251,
     "body_fat_rate": 30.6,
@@ -100,7 +100,7 @@ Every protected routes must be authenticated with the bearer token in request's 
     "data": {
         "id": 25075,
         "code": "40B79B42-188C-EE4A-8ECC-B8E338693157",
-        "body_weight": 79.25,
+        "weight": 79.25,
         "bmi": 27.4,
         "body_fat": 24.2505,
         "body_fat_rate": 30.6,
