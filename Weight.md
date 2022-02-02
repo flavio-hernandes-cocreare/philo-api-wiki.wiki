@@ -68,7 +68,8 @@ Every protected routes must be authenticated with the bearer token in request's 
 
 *POST`/api/user/weight`*
 
-> All fields are required*.
+> only body_weight is required*.
+> the field that is not informed will be filled with the value of the last reading
 
 *request:*
 
