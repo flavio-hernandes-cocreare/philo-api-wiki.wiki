@@ -60,21 +60,38 @@ Every protected routes must be authenticated with the bearer token in request's 
 
 ```json
 {
-    "data": {
-        "timestamp": "2021-11-03T23:03:00.000000Z",
-        "fall_asleep_time": "2021-11-03T22:00:00.000000Z",
-        "wakeup_time": "2021-11-04T09:00:00.000000Z",
-        "light_sleep_time": 402,
-        "deep_sleep_time": 243,
-        "dream_time": 351,
-        "awake_time": 294,
-        "all_sleep_time": null,
-        "wakeup_count": null,
-        "deep_sleep_part": null,
-        "sleep_score": null,
-        "sleep_latency": null,
-        "go_bed_time": null,
-        "sleep_efficiency": null
-    }
+	"data": {
+		"timestamp": "2022-02-14T05:07:00.000000Z",
+		"fall_asleep_time": "2022-02-13T20:33:00.000000Z",
+		"wakeup_time": "2022-02-14T05:07:00.000000Z",
+		"light_sleep_time": 255,
+		"deep_sleep_time": 124,
+		"dream_time": 135,
+		"awake_time": 0,
+		"all_sleep_time": 514,
+		"wakeup_count": 0,
+		"deep_sleep_part": 61,
+		"sleep_score": 80,
+		"sleep_latency": 2147483647,
+		"go_bed_time": "1969-12-31T21:00:00.000000Z",
+		"sleep_efficiency": 0
+	}
 }
 ```
+
+### Propriedades
+| timestamp        | datetime | Data da captura dos dados        |
+|------------------|----------|----------------------------------|
+| fall_asleep_time | datetime | Hora em que o usuário adormeceu  |
+| wakeup_time      | datetime | Hora em que o usuário acordou    |
+| light_sleep_time | int      | Duração do sono leve             |
+| deep_sleep_time  | int      | Duração do sono profundo         |
+| dream_time       | int      | Duração do sono sonho            |
+| awake_time       | int      | Duração do despertar             |
+| all_sleep_time   | int      | Total do tempo de sono           |
+| wakeup_count     | int      | Total do tempo acordado          |
+| deep_sleep_part  | int      | Total do tempo de sono profundo  |
+| sleep_score      | int      | Nota para o sono                 |
+| sleep_latency    | int      |                                  |
+| go_bed_time      | datetime | Hora em que o usuário foi dormir |
+| sleep_efficiency | int      | Eficiencia do sono               |
