@@ -4,7 +4,7 @@ Every protected routes must be authenticated with the bearer token in request's 
 
 ### All user questions
 
-* GET: `/api/user/questions`*
+*GET: `/api/user/questions`*
 *Response:*
 
 ```json
