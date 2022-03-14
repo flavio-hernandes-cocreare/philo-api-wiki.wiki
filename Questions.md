@@ -129,7 +129,7 @@ Every protected routes must be authenticated with the bearer token in request's 
 ```
 
 
-**Question types**
+## Question types
 | Type     | Description                                        |
 |----------|----------------------------------------------------|
 | text     | Texto livre sem quebra de linha                    |
