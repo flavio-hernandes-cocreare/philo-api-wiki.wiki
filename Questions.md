@@ -127,3 +127,15 @@ Every protected routes must be authenticated with the bearer token in request's 
   }
 }
 ```
+
+
+**Question types**
+| Type     | Description                                        |
+|----------|----------------------------------------------------|
+| text     | Texto livre sem quebra de linha                    |
+| textarea | Texto livre com quebra de linha                    |
+| radio    | Lista de opções porém pode selecionar apenas uma   |
+| checkbox | Lista de opções e multipla escolha                 |
+| decimal  | Valor númerico que pode ter ponto de separação (.) |
+| integer  | Valor númerico                                     |
+| datetime | Data e hora                                        |
