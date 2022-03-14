@@ -139,3 +139,14 @@ Every protected routes must be authenticated with the bearer token in request's 
 | decimal  | Valor númerico que pode ter ponto de separação (.) |
 | integer  | Valor númerico                                     |
 | datetime | Data e hora                                        |
+
+---
+Hoje existe 4 tabelas que compoeem o sistema, são elas:
+- question_steps = Utilizado para guardar as etapas do questionario
+- questions = Utilizado para definir uma pergunta, essa mesma fica de baixo de um questionario
+- question_options = Utilizado para definir as opções de resposta de uma pergunta, isso para quando a questão é do tipo (radio, checkbox)
+- question_answers = Utilizado para armazenar as respostas do usuário para uma pergunta, quando a questão for do tipo checkbox, pode salvar mais de uma resposta para aquela questão
+Observações
+- As questões possuem um tipo que são eles (decimal, integer, datetime, text, textarea, radio e checkbox), sendo que pode existir novos no futuro.
+- As questões possuem um campo "require_option_id" ele ser pra quando uma questão depende de outra por exemplo, pergunta ID 3 depende da pergunta de ID 2 com a resposta de ID 4
+- Nas resposta só é necessario informar o "option_id" quando a pergunta for do tipo (radio, checkbox)
