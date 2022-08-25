@@ -138,6 +138,28 @@ The password needs to follows the [password rules](#password-rules).
 }
 ```
 
+*When used without the code parameter, the api will send an email with the code to perform the 2FA.*
+
+*Response:*
+
+```json
+{
+    "data": {
+        "message": "Código de autenticação enviado",
+    }
+}
+```
+
+*Body:*
+
+```json
+{
+    "email": "user@philo.care",
+    "password": "secret",
+    "code": "123456"
+}
+```
+
 *Response:*
 
 ```json
