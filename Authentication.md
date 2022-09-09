@@ -13,6 +13,7 @@ Description of all routes related to user authentication.
   - [Who am I](#who-am-i)
   - [Reset password](#reset-password)
     - [Request new password](#request-new-password)
+    - [Validate password token](#validate-password-token)
     - [Setting new password](#setting-new-password)
   - [Validate e-mail](#validate-e-mail)
   - [Check e-mail code](#check-e-mail-code)
@@ -261,6 +262,29 @@ This action sends an email with a 40-digit alphanumeric token valid for 15 minut
 > NOTE: For security reasons any email entered will return a OK 200 status, even if the email does not exist.
 >
 > A *"success"* message is safer then *"user with those credentials was not found"*
+
+### Validate password token
+
+*NO-AUTH POST: `/api/auth/validate-password-token`*
+
+*Body:*
+
+```json
+{
+    "email": "user@philo.care",
+    "token": "123456"
+}
+```
+
+*Response:*
+
+```json
+{
+    "data": {
+        "message": "Token válido."
+    }
+}
+```
 
 ### Setting new password
 
