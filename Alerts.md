@@ -58,66 +58,7 @@
         "label": "1",
         "active": true
       },
-      {
-        "url": "https:\/\/api.philo.solutions\/api\/v1\/alerts?page=2",
-        "label": "2",
-        "active": false
-      },
-      {
-        "url": "https:\/\/api.philo.solutions\/api\/v1\/alerts?page=3",
-        "label": "3",
-        "active": false
-      },
-      {
-        "url": "https:\/\/api.philo.solutions\/api\/v1\/alerts?page=4",
-        "label": "4",
-        "active": false
-      },
-      {
-        "url": "https:\/\/api.philo.solutions\/api\/v1\/alerts?page=5",
-        "label": "5",
-        "active": false
-      },
-      {
-        "url": "https:\/\/api.philo.solutions\/api\/v1\/alerts?page=6",
-        "label": "6",
-        "active": false
-      },
-      {
-        "url": "https:\/\/api.philo.solutions\/api\/v1\/alerts?page=7",
-        "label": "7",
-        "active": false
-      },
-      {
-        "url": "https:\/\/api.philo.solutions\/api\/v1\/alerts?page=8",
-        "label": "8",
-        "active": false
-      },
-      {
-        "url": "https:\/\/api.philo.solutions\/api\/v1\/alerts?page=9",
-        "label": "9",
-        "active": false
-      },
-      {
-        "url": "https:\/\/api.philo.solutions\/api\/v1\/alerts?page=10",
-        "label": "10",
-        "active": false
-      },
-      {
-        "url": null,
-        "label": "...",
-        "active": false
-      },
-      {
-        "url": "https:\/\/api.philo.solutions\/api\/v1\/alerts?page=70",
-        "label": "70",
-        "active": false
-      },
-      {
-        "url": "https:\/\/api.philo.solutions\/api\/v1\/alerts?page=71",
-        "label": "71",
-        "active": false
-      },
+      ...
       {
         "url": "https:\/\/api.philo.solutions\/api\/v1\/alerts?page=2",
         "label": "Next &raquo;",
