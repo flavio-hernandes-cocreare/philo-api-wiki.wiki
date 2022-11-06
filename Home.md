@@ -37,3 +37,5 @@
     * [Healt Data](https://github.com/flavio-hernandes-cocreare/philo-api-wiki/wiki/Health-Data)
     * [Goal](https://github.com/flavio-hernandes-cocreare/philo-api-wiki/wiki/Goal)
     * [Questions](https://github.com/flavio-hernandes-cocreare/philo-api-wiki/wiki/Questions)
+  * Alerts
+    * [Alerts](https://github.com/flavio-hernandes-cocreare/philo-api-wiki/wiki/Alerts)
