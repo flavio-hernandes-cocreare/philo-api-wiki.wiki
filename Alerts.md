@@ -73,4 +73,4 @@
 }
 ```
 
-## Allowed filters
+## Allowed parameters
