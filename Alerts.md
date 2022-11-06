@@ -72,3 +72,5 @@
   }
 }
 ```
+
+## Allowed filters
