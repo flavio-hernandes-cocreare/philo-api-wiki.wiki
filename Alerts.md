@@ -74,3 +74,8 @@
 ```
 
 ## Allowed parameters
+| Name  | Type    | Description                                             | Exemple                                                                                       |
+|-------|---------|---------------------------------------------------------|-----------------------------------------------------------------------------------------------|
+| limit | integer | Limite de registros a ser exibido por página, padrão 25 | ?limit=10                                                                                     |
+| sort  | array   | Ordenação dos registros.                                | ?sort[id]=desc&sort[code]=asc                                                                 |
+| f     | array   | Filtros.                                                | ?f[0][column]=code&f[0][operator]=equal_to&f[0][query_1]=0068D490-A023-089E-6E22-3EEFFCC3C8E0 |
