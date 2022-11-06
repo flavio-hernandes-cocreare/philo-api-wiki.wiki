@@ -79,3 +79,27 @@
 | limit | integer | Limite de registros a ser exibido por página, padrão 25 | ?limit=10                                                                                     |
 | sort  | array   | Ordenação dos registros.                                | ?sort[id]=desc&sort[code]=asc                                                                 |
 | f     | array   | Filtros.                                                | ?f[0][column]=code&f[0][operator]=equal_to&f[0][query_1]=0068D490-A023-089E-6E22-3EEFFCC3C8E0 |
+
+## Allowed operators
+
+| Name                     | Description                                |
+|--------------------------|--------------------------------------------|
+| equal_to                 | Igual a                                    |
+| not_equal_to             | Diferente de                               |
+| less_than                | Menor que                                  |
+| greater_than             | Maior que                                  |
+| less_than_or_equal_to    | Menor e igual a                            |
+| greater_than_or_equal_to | Maior e igual a                            |
+| between                  | Entre                                      |
+| not_between              | Não entre                                  |
+| includes                 | É um deste (Valores separador por vírgula) |
+| not_includes             | Não é um deste                             |
+| is_empty                 | Vazio                                      |
+| is_not_empty             | Não vazio                                  |
+| contains                 | Contém o texto                             |
+| starts_with              | Começa com                                 |
+| ends_with                | Termino com                                |
+| in_the_past              | No passado de                              |
+| in_the_next              | No futuro de                               |
+| in_the_period            | No periodo                                 |
+| between_date             | Entre datas                                |
